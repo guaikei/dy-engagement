@@ -6,6 +6,11 @@ name: dy-engagement
 description: 抖音互动数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音互动数据｜关键词搜索·点赞评论·收藏分享·互动指标"
+display_name_en: "Douyin Engagement"
+description_zh: "抖音互动公开数据（只读）：作品与评论的点赞数、评论数、收藏数、分享数、播放量等互动指标，关键词搜视频/图文，另支持用户/达人搜索与公域获客/竞品截流线索，为互动指标数据整理提供结构化 JSON 数据。"
+description_en: "Read-only public Douyin engagement data: likes, comments, favorites, shares and view counts for videos and comments. Keyword search for videos and image posts, user and creator search, creator posts, video details, comments and real-time hot list, all as structured JSON for demand mining and lead generation. No login required."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
